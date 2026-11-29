@@ -1,0 +1,7 @@
+/build/
+__pycache__/
+# Your ROM stays out of the repository.
+*.md
+!README.md
+!*/README.md
+*.zip

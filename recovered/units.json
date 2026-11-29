@@ -1,0 +1,804 @@
+{
+ "note": "Compile units. Each lists the functions compiled together in one C file, in ROM order: \"group\" units are contiguous; \"reserved\" units leave gaps (DS.B) for code between them. flags are the compiler driver options, backend_flags extra back-end options after -ON2000, assembler_flags the ASM68K -f option; runtime_remainder binds the ROM's long remainder routine (__lrem at 0xFF9A2).",
+ "units": [
+  {
+   "functions": [
+    "WaitForFF0000",
+    "sub_D3E10",
+    "sub_D3E24"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "InfiniteLoop"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi"
+  },
+  {
+   "functions": [
+    "NewLife",
+    "sub_D3F5E",
+    "sub_D3FAC",
+    "sub_D4228",
+    "StartGame",
+    "sub_D4414",
+    "sub_D44BC",
+    "sub_D4500",
+    "sub_D46FE",
+    "sub_D47DE",
+    "sub_D4830",
+    "sub_D48E2",
+    "sub_D4EFE",
+    "sub_D4F2A",
+    "main",
+    "sub_D54CE",
+    "PlaySong",
+    "sub_D562C",
+    "sub_D565E",
+    "sub_D567E",
+    "sub_D56A8",
+    "sub_D56C8"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -Oz42 -Oz13 -On13",
+   "assembler_flags": "PCR",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D56E0",
+    "sub_D56FA"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D574E",
+    "sub_D58B0",
+    "sub_D591E",
+    "sub_D5A06",
+    "sub_D5B2E",
+    "sub_D5DF8",
+    "sub_D5F16",
+    "sub_D60E8",
+    "sub_D617A",
+    "sub_D6194",
+    "sub_D61AC",
+    "sub_D61B8",
+    "sub_D61C4",
+    "sub_D61D2",
+    "sub_D61EA"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -nOc -nOi",
+   "backend_flags": "-ON3088 -Oz44 -On12 -On10 -On6",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_D67DA",
+    "SignedMultiply",
+    "sub_D67F2"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi -Mr5",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "abs"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi"
+  },
+  {
+   "functions": [
+    "sub_D6A9E"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "backend_flags": "-On13"
+  },
+  {
+   "functions": [
+    "sub_D6C2A",
+    "sub_D7AB8"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi -Os",
+   "backend_flags": "-On9",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D7B32",
+    "sub_D7B60",
+    "sub_D7BAE",
+    "sub_D7C60",
+    "sub_D7CCC",
+    "sub_D815C",
+    "sub_D819E",
+    "sub_D81C0"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10"
+  },
+  {
+   "functions": [
+    "sub_D81D8",
+    "sub_D831C",
+    "sub_D835A",
+    "sub_D83B2",
+    "sub_D8404"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi -nOg"
+  },
+  {
+   "functions": [
+    "sub_D8410",
+    "sub_D845C"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "backend_flags": "-On12 -On10",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D84F2",
+    "sub_D8558",
+    "sub_D856A",
+    "sub_D857C"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi -nOg",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D85A0",
+    "sub_D85F4"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi -Os",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D861A"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi -nOg",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D863E",
+    "sub_D8674",
+    "sub_D8688",
+    "sub_D8698",
+    "sub_D86CA",
+    "sub_D86E6",
+    "sub_D8702",
+    "sub_D871E"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi -Os",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D873A"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "backend_flags": "-On12 -On10 -On6",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_D8F22",
+    "sub_DB234",
+    "sub_DB4A0",
+    "sub_DB5B8",
+    "sub_DB654",
+    "sub_DB69C",
+    "sub_DB744"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON13961 -ON3088"
+  },
+  {
+   "functions": [
+    "sub_DB7CC",
+    "sub_DB836",
+    "sub_DB880",
+    "sub_DB8CC",
+    "sub_DB900",
+    "sub_DBC60",
+    "sub_DBCEA",
+    "sub_DBD1E",
+    "sub_DBF62",
+    "sub_DBFC8",
+    "sub_DC0D8",
+    "LoseLife",
+    "sub_DC29C",
+    "sub_DC324",
+    "sub_DC3DE",
+    "sub_DCBB0",
+    "sub_DCDFE",
+    "sub_DCE40",
+    "sub_DCE84",
+    "sub_DCF8C",
+    "sub_DCFC0",
+    "sub_DDCC4",
+    "sub_DDE6C"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-Oz13 -ON20826 -ON13961",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_DDF5A",
+    "sub_DDF9E"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -nOc -nOi"
+  },
+  {
+   "functions": [
+    "sub_DE08E"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON13961 -Oz13"
+  },
+  {
+   "functions": [
+    "sub_DE774",
+    "sub_DE79A",
+    "sub_DE816",
+    "sub_DE87A",
+    "sub_DE8EC",
+    "sub_DE996",
+    "sub_DE9D4",
+    "sub_DEBB4",
+    "sub_DEC6C",
+    "sub_DED78",
+    "sub_DF232",
+    "sub_DF7A6",
+    "sub_DF85A",
+    "sub_DF89C",
+    "sub_DFAE0"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON13961 -Oz42 -On12 -On10 -Oz13",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "LevelStart",
+    "sub_E1A48",
+    "sub_E1ABE",
+    "sub_E1B00"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_E1B5A",
+    "GetRing",
+    "sub_E1CAE",
+    "sub_E1D10",
+    "sub_E1ECA",
+    "sub_E1F48",
+    "sub_E1F5C",
+    "sub_E1FC6",
+    "sub_E1FE0"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -Oz44",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_E2018",
+    "sub_E206A",
+    "sub_E2F94"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10"
+  },
+  {
+   "functions": [
+    "sub_E2FB2"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_E2FF0",
+    "sub_E3056",
+    "sub_E3086",
+    "sub_E30B6",
+    "sub_E30F0",
+    "sub_E312A",
+    "sub_E3150",
+    "sub_E482A",
+    "sub_E4936",
+    "sub_E496E",
+    "sub_E4A1A",
+    "sub_E4A4A",
+    "sub_E4A8C",
+    "sub_E4AC6"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -On12 -On10 -Oz44",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_E4B64",
+    "sub_E4DD0"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi -nOg"
+  },
+  {
+   "functions": [
+    "sub_E509C",
+    "sub_E510A",
+    "sub_E5138",
+    "sub_E603E"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10 -Oz42 -Oz13"
+  },
+  {
+   "functions": [
+    "sub_E6240",
+    "sub_E65DA",
+    "sub_E7146",
+    "sub_E7268",
+    "sub_E738C",
+    "sub_E74D8",
+    "sub_E7510"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -On12 -On10 -Oz13",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_E7548",
+    "sub_E7584",
+    "sub_E75B6",
+    "sub_E98C0",
+    "sub_E9904",
+    "sub_E992E",
+    "sub_E9968",
+    "sub_E99D2",
+    "sub_E9A56",
+    "sub_E9C9E",
+    "sub_E9CE8"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -On12 -On10 -Oz44"
+  },
+  {
+   "functions": [
+    "sub_E9D3A",
+    "sub_E9DC0",
+    "sub_EA2BA"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10 -Oz13",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_EACA6"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_EACC2"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_EACDE",
+    "sub_EAD14",
+    "sub_EAD4A",
+    "sub_EADCC",
+    "sub_EAE4C",
+    "sub_EAECE",
+    "sub_EAF4E",
+    "sub_EAFB6",
+    "sub_EB01C",
+    "sub_EB084"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_EB0EA",
+    "sub_EB288",
+    "sub_EB504",
+    "sub_EB6C2",
+    "sub_EB764",
+    "sub_ED026"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON13961 -Oz42 -ON3088",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_ED044",
+    "sub_ED1B6",
+    "sub_ED288",
+    "sub_ED2C2",
+    "sub_ED358",
+    "sub_ED47E",
+    "sub_ED4C6",
+    "sub_ED506",
+    "sub_ED5D8",
+    "sub_EDB1A"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_EDBBC"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi -nOg",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_EDDF2",
+    "sub_EF45E",
+    "sub_EF4E8"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON13961 -ON3088",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_EF50E",
+    "sub_EF544",
+    "sub_EF590",
+    "sub_F08E0",
+    "sub_F0948",
+    "sub_F0A10",
+    "sub_F0AF6",
+    "sub_F0B72",
+    "sub_F0BD2",
+    "sub_F0D16",
+    "sub_F0DD6",
+    "sub_F0E5A",
+    "sub_F1068"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -On12 -On10"
+  },
+  {
+   "functions": [
+    "sub_F10C2",
+    "sub_F145E",
+    "sub_F2554"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10 -Oz42 -Oz13"
+  },
+  {
+   "functions": [
+    "sub_F2652",
+    "sub_F2808",
+    "sub_F2946",
+    "sub_F2BB2",
+    "sub_F2C20",
+    "sub_F2C44"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -Oz44 -Oz13 -Oz42"
+  },
+  {
+   "functions": [
+    "sub_F2C82",
+    "sub_F2E12"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -Oz42 -Od1",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_F2E26",
+    "sub_F2F96",
+    "sub_F3148"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088",
+   "assembler_flags": "PCR",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F31EA",
+    "sub_F3200"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F3362",
+    "sub_F34AE"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F360E",
+    "sub_F3676",
+    "sub_F376A"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F3774"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10 -On23",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "WaitForVBlank"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "ForceUnholdButton"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi"
+  },
+  {
+   "functions": [
+    "sub_F49B8",
+    "sub_F4ABA",
+    "sub_F4AE4",
+    "sub_F4C36",
+    "sub_F4D00",
+    "sub_F4D2A",
+    "sub_F4DFE",
+    "sub_F4F00",
+    "sub_F4F2A",
+    "sub_F504A"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON13961",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F5122",
+    "sub_F52EC"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10 -ON13961",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F54F8"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F5522"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi -Os",
+   "backend_flags": "-ON13961",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F5684",
+    "sub_F56D0"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-Oz44 -ON13961",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F5B9E",
+    "sub_F5C66",
+    "sub_F5C98",
+    "sub_F5D02",
+    "sub_F5E0E",
+    "sub_F5F82"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-On12 -On10 -ON13961 -Oz42 -ON3088",
+   "assembler_flags": "PCR"
+  },
+  {
+   "functions": [
+    "sub_F5FE4",
+    "StopZ80AndWait",
+    "TurnOffZ80BusReq"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi -Mcp",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_F62F4",
+    "sub_F6382",
+    "sub_F641C",
+    "sub_F64EC",
+    "PrintBonusStageMsg",
+    "sub_F6A0E",
+    "sub_F6A4C",
+    "sub_F6A66",
+    "sub_F6ACA",
+    "sub_F6B2E",
+    "sub_F6B92",
+    "sub_F6BF6",
+    "sub_F780E",
+    "sub_F785A",
+    "sub_F789A",
+    "sub_F78C6",
+    "sub_F798A",
+    "sub_F7AFE",
+    "sub_F7C08",
+    "sub_F7D8E",
+    "sub_F7DDC",
+    "sub_F7E8E",
+    "sub_F8578",
+    "sub_F866C",
+    "sub_F89FC",
+    "sub_F8C4C",
+    "sub_F8EAE",
+    "sub_F90C4",
+    "sub_F9392",
+    "sub_F95EC",
+    "sub_F9656",
+    "sub_FA000",
+    "sub_FA248",
+    "sub_FA536",
+    "sub_FA588"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -On12 -On10 -Oz44 -On47 -ON13961 -On48 -ON20826 -Oz42 -On42",
+   "assembler_flags": "PCR",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_FE460"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -Oc -nOi -nOg",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_FE6C6",
+    "sub_FE758",
+    "sub_FE784"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "runtime_remainder": true
+  },
+  {
+   "functions": [
+    "sub_FEB98"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi -nOg"
+  },
+  {
+   "functions": [
+    "sub_FED1C"
+   ],
+   "layout": "group",
+   "flags": "-O -Oe -nOc -nOi",
+   "backend_flags": "-On12 -On10 -On47"
+  },
+  {
+   "functions": [
+    "sub_FED7E",
+    "sub_FEF2A",
+    "sub_FF174",
+    "sub_FF1F0",
+    "sub_FF2A6",
+    "sub_FF396",
+    "sub_FF446",
+    "sub_FF4B4",
+    "sub_FF5A4",
+    "sub_FF64A",
+    "sub_FF6B4",
+    "sub_FF73E",
+    "sub_FF7F0",
+    "sub_FF834"
+   ],
+   "layout": "reserved",
+   "flags": "-O -Oe -Oc -nOi",
+   "backend_flags": "-ON3088 -On12 -On10 -Oz42",
+   "assembler_flags": "PCR",
+   "runtime_remainder": true
+  }
+ ]
+}
