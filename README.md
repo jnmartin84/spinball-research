@@ -1,6 +1,6 @@
 # Sonic Spinball in C
 
-AI Disclosure: GPT 6 Astra and Opus 5.5 for compiler research, decomp and janky Saturn port. 
+AI Disclosure: GPT 6 Astra and Claude Opus 5.5 for compiler research, decomp and janky Saturn port. 
 
 C source for 336 routines of *Sonic Spinball* (Mega Drive / Genesis, 1993),
 169,744 bytes of the game's code. Each compiles, with the compiler the game
