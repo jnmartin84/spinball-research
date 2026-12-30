@@ -9,7 +9,7 @@ This repository also contains:
 - the compiler: Microtec MCC68K 4.3K, translated to portable C, so the game's
   C can be compiled on any computer, without DOS ([`compiler/`](compiler/README.md));
 - a prototype port of the game to the Sega Saturn built from this same C, translated
-  for the Saturn's SH-2 ([`port/saturn/`](port/saturn/README.md)). It is buggy, I don't particularly care about the port. Proof of concept.
+  for the Saturn's SH-2 ([`port/saturn/`](port/saturn/README.md)). It is buggy, I don't particularly care about the port. Proof of concept for what you can do when you have the C code for a game that was originally C.
 
 It contains none of the game's graphics, music or level data and none of its
 remaining assembly. The check below and the Saturn port need your own copy of
